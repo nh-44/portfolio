@@ -478,7 +478,10 @@ export default function ConsoleLayout({ children, settings, onOpenTerminal }) {
                 ))}
               </div>
             </div>
+          </div>
         </aside>
+
+      </div>
 
       {/* Bottom Console Statusbar */}
       <footer className="h-6 bg-[#070709] border-t border-white/5 flex items-center justify-between px-4 text-[10px] font-mono text-slate-500 select-none z-50">
