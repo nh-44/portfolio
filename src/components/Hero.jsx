@@ -16,10 +16,7 @@ const LinkedinIcon = ({ className = "w-4 h-4" }) => (
   </svg>
 );
 
-const defaultRoles = [
-  "Software Engineer",
-  "AI & ML Engineer"
-];
+const defaultRoles = [];
 
 export default function Hero({ settings, onOpenTerminal }) {
   const [currentRoleIndex, setCurrentRoleIndex] = useState(0);
@@ -28,15 +25,15 @@ export default function Hero({ settings, onOpenTerminal }) {
 
   // Extract variables
   const name = settings?.hero_heading || 'Naveen S';
-  const tagline = settings?.hero_description || 'Software Engineer-in-Training specializing in backend systems, document intelligence, applied machine learning, and GenAI tooling.';
-  const aboutPreview = settings?.about_text || 'Software Engineer-in-Training with experience in backend systems, document intelligence, applied machine learning, and GenAI tooling. Proven ability to build data processing pipelines involving PDF parsing, semantic similarity, and LLM-based reasoning.';
-  const profilePic = settings?.profile_picture_url || 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&h=400&q=80';
-  const socials = settings?.social_links || {};
+  const tagline = settings?.hero_description ;
+  const aboutPreview = settings?.about_text ;
+  const profilePic = settings?.profile_picture_url ;
+  const socials = settings?.social_links ;
 
   const roles = settings?.quick_facts && settings.quick_facts.length > 0
     ? settings.quick_facts.slice(0, 4)
     : defaultRoles;
-
+  /*
   useEffect(() => {
     const role = roles[currentRoleIndex];
     let timeout;
@@ -60,7 +57,7 @@ export default function Hero({ settings, onOpenTerminal }) {
 
     return () => clearTimeout(timeout);
   }, [displayedText, isDeleting, currentRoleIndex, roles]);
-
+*/
   return (
     <section className="relative pt-4 pb-12 overflow-hidden min-h-[70vh] flex items-center">
       {/* Background glow Orbs */}
