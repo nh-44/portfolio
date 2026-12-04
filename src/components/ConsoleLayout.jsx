@@ -459,15 +459,6 @@ export default function ConsoleLayout({ children, settings, onOpenTerminal }) {
               </div>
             </div>
 
-            {/* Current Mission */}
-            <div className="bg-[#0C0C0F] border border-white/5 p-3 rounded-xl">
-              <div className="text-[9px] text-slate-500 mb-1 uppercase tracking-wider font-bold">Current Mission</div>
-              <div className="text-xs font-semibold text-amber-400 flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-accent flex-shrink-0" />
-                <span>{dossierData.currentMission || "Building PatentEase"}</span>
-              </div>
-            </div>
-
             {/* Specialization */}
             <div className="bg-[#0C0C0F] border border-white/5 p-3 rounded-xl">
               <div className="text-[9px] text-slate-500 mb-1.5 uppercase tracking-wider font-bold">Specialization</div>
@@ -487,59 +478,6 @@ export default function ConsoleLayout({ children, settings, onOpenTerminal }) {
                 ))}
               </div>
             </div>
-
-            {/* Track Record Stats */}
-            <div className="bg-[#0C0C0F] border border-white/5 p-3 rounded-xl space-y-2">
-              <div className="text-[9px] text-slate-500 mb-1 uppercase tracking-wider font-bold">Track Record</div>
-              <div className="grid grid-cols-2 gap-2 text-center">
-                <div className="bg-[#131318] p-1.5 rounded-lg border border-white/5">
-                  <div className="text-xs font-extrabold text-accent">{dossierData.stats?.projects || '15+'}</div>
-                  <div className="text-[8px] text-slate-400 font-mono">Projects</div>
-                </div>
-                <div className="bg-[#131318] p-1.5 rounded-lg border border-white/5">
-                  <div className="text-xs font-extrabold text-emerald-400">{dossierData.stats?.leadershipRoles || '3'}</div>
-                  <div className="text-[8px] text-slate-400 font-mono">Leadership</div>
-                </div>
-                <div className="bg-[#131318] p-1.5 rounded-lg border border-white/5">
-                  <div className="text-xs font-extrabold text-sky-400">{dossierData.stats?.hackathons || '8'}</div>
-                  <div className="text-[8px] text-slate-400 font-mono">Hackathons</div>
-                </div>
-              </div>
-              <div className="bg-[#131318] p-1.5 rounded-lg border border-white/5 text-center mt-1">
-                <div className="text-xs font-extrabold text-amber-300">{dossierData.stats?.researchProjects || '2'}</div>
-                <div className="text-[8px] text-slate-400 font-mono">Research Projects</div>
-              </div>
-            </div>
-
-            {/* System Accent Switcher */}
-            <div className="bg-[#0C0C0F] border border-white/5 p-3 rounded-xl">
-              <div className="text-[9px] text-slate-500 mb-2 font-bold">ACCENT THEME</div>
-              <div className="grid grid-cols-5 gap-1.5">
-                {[
-                  { name: 'gold', hex: '#EAB308' },
-                  { name: 'steel', hex: '#3F3F46' },
-                  { name: 'cyan', hex: '#06B6D4' },
-                  { name: 'blue', hex: '#2563EB' },
-                  { name: 'red', hex: '#EF4444' }
-                ].map((c) => (
-                  <button
-                    key={c.name}
-                    onClick={() => handleAccentChange(c.hex)}
-                    className="p-1 rounded bg-[#131318] hover:bg-white/5 border border-white/5 text-[8px] text-center uppercase font-bold hover:text-white transition-colors"
-                    title={`Switch to ${c.name} accent`}
-                  >
-                    <span className="block w-2.5 h-2.5 rounded-full mx-auto mb-1 border border-white/10" style={{ backgroundColor: c.hex }} />
-                    {c.name}
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-white/5 pt-3.5 mt-auto text-[9px] text-slate-600 font-mono flex items-center justify-between">
-            <span>node: 24.17.0</span>
-            <span>db: postgres</span>
-          </div>
         </aside>
 
       </div>
