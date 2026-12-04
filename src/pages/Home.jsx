@@ -14,6 +14,8 @@ export default function Home({ settings, onOpenTerminal }) {
       <Hero settings={settings} onOpenTerminal={onOpenTerminal} />
       {/* About section */}
       <About settings={settings} />
+      {/* Skills section */}
+      <Skills settings={settings} />
     </div>
   );
 }
