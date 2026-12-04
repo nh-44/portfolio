@@ -33,7 +33,7 @@ export default function Hero({ settings, onOpenTerminal }) {
   const roles = settings?.quick_facts && settings.quick_facts.length > 0
     ? settings.quick_facts.slice(0, 4)
     : defaultRoles;
-  /*
+  
   useEffect(() => {
     const role = roles[currentRoleIndex];
     let timeout;
@@ -57,7 +57,7 @@ export default function Hero({ settings, onOpenTerminal }) {
 
     return () => clearTimeout(timeout);
   }, [displayedText, isDeleting, currentRoleIndex, roles]);
-*/
+
   return (
     <section className="relative pt-4 pb-12 overflow-hidden min-h-[70vh] flex items-center">
       {/* Background glow Orbs */}
